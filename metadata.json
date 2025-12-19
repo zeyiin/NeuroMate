@@ -1,0 +1,9 @@
+{
+  "name": "NeuroMate",
+  "description": "AI-Based Smart Care App for Alzheimer’s Patients offering memory support, safety tracking, and caregiver oversight.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
